@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Button?>
+
+<BorderPane xmlns="http://javafx.com/javafx/11" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.delivery.controller.MainController">
+
+    <top>
+        <VBox alignment="CENTER" spacing="10" style="-fx-padding: 10;">
+            <Label text="Bem-vindo ao Sistema de Delivery" style="-fx-font-size: 20px;"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox alignment="CENTER" spacing="15">
+            <Label fx:id="statusLabel" text="Nenhum banco de dados conectado."/>
+            <Button text="Carregar Clientes (Mock)" onAction="#handleCarregarClientes"/>
+        </VBox>
+    </center>
+
+    <left>
+        <VBox style="-fx-padding: 10; -fx-background-color: #f0f0f0;" spacing="10">
+            <Button text="Clientes"/>
+            <Button text="Restaurantes"/>
+            <Button text="Pedidos"/>
+        </VBox>
+    </left>
+
+</BorderPane>
