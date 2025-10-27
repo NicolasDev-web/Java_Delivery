@@ -1,59 +1,58 @@
 package com.delivery.model;
-import java.time.LocalDateTime;
+import java.time.LocalTime;
 
 public class Pedido {
-    private Long id;
-    private Long idCliente;
-    private String status;
-    private String pagamento; // (Pode ser o ID ou o nome do método)
-    private String avaliacao;
-    private double precoPedido;
-    private String motoboy;
-    private LocalDateTime inicioPedido;
-    private LocalDateTime fimPedido;
-    private String enderecoRestaurante;
-    private Long idRestaurante;
-    private Long enderecoId;
+    private Integer id; //
+    private Integer idCliente; //
+    private StatusPedido status; //
+    private Integer idPagamento; //
+    private int avaliacao; //
+    private double precoPedido; //
+    private Integer idEntregador; //
+    private Integer idRestaurante; //
+    private LocalTime inicioPedido; //
+    private LocalTime fimPedido; //
+    private Integer idEnderecoCliente; //
 
     public Pedido() {}
 
-    public Long getId() {
+    public Integer getId() {
         return id;
     }
 
-    public void setId(Long id) {
+    public void setId(Integer id) {
         this.id = id;
     }
 
-    public Long getIdCliente() {
+    public Integer getIdCliente() {
         return idCliente;
     }
 
-    public void setIdCliente(Long idCliente) {
+    public void setIdCliente(Integer idCliente) {
         this.idCliente = idCliente;
     }
 
-    public String getStatus() {
+    public StatusPedido getStatus() {
         return status;
     }
 
-    public void setStatus(String status) {
+    public void setStatus(StatusPedido status) {
         this.status = status;
     }
 
-    public String getPagamento() {
-        return pagamento;
+    public Integer getIdPagamento() {
+        return idPagamento;
     }
 
-    public void setPagamento(String pagamento) {
-        this.pagamento = pagamento;
+    public void setIdPagamento(Integer idPagamento) {
+        this.idPagamento = idPagamento;
     }
 
-    public String getAvaliacao() {
+    public int getAvaliacao() {
         return avaliacao;
     }
 
-    public void setAvaliacao(String avaliacao) {
+    public void setAvaliacao(int avaliacao) {
         this.avaliacao = avaliacao;
     }
 
@@ -65,52 +64,43 @@ public class Pedido {
         this.precoPedido = precoPedido;
     }
 
-    public String getMotoboy() {
-        return motoboy;
+    public Integer getIdEntregador() {
+        return idEntregador;
     }
 
-    public void setMotoboy(String motoboy) {
-        this.motoboy = motoboy;
+    public void setIdEntregador(Integer idEntregador) {
+        this.idEntregador = idEntregador;
     }
 
-    public LocalDateTime getInicioPedido() {
-        return inicioPedido;
-    }
-
-    public void setInicioPedido(LocalDateTime inicioPedido) {
-        this.inicioPedido = inicioPedido;
-    }
-
-    public LocalDateTime getFimPedido() {
-        return fimPedido;
-    }
-
-    public void setFimPedido(LocalDateTime fimPedido) {
-        this.fimPedido = fimPedido;
-    }
-
-    public String getEnderecoRestaurante() {
-        return enderecoRestaurante;
-    }
-
-    public void setEnderecoRestaurante(String enderecoRestaurante) {
-        this.enderecoRestaurante = enderecoRestaurante;
-    }
-
-    public Long getIdRestaurante() {
+    public Integer getIdRestaurante() {
         return idRestaurante;
     }
 
-    public void setIdRestaurante(Long idRestaurante) {
+    public void setIdRestaurante(Integer idRestaurante) {
         this.idRestaurante = idRestaurante;
     }
 
-    public Long getEnderecoId() {
-        return enderecoId;
+    public LocalTime getInicioPedido() {
+        return inicioPedido;
     }
 
-    public void setEnderecoId(Long enderecoId) {
-        this.enderecoId = enderecoId;
+    public void setInicioPedido(LocalTime inicioPedido) {
+        this.inicioPedido = inicioPedido;
+    }
+
+    public LocalTime getFimPedido() {
+        return fimPedido;
+    }
+
+    public void setFimPedido(LocalTime fimPedido) {
+        this.fimPedido = fimPedido;
+    }
+
+    public Integer getIdEnderecoCliente() {
+        return idEnderecoCliente;
+    }
+
+    public void setIdEnderecoCliente(Integer idEnderecoCliente) {
+        this.idEnderecoCliente = idEnderecoCliente;
     }
 }
-

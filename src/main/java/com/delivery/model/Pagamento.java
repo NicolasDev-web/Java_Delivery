@@ -1,17 +1,18 @@
 package com.delivery.model;
 
+// Baseado em ambientededados_pagamento.sql
 public class Pagamento {
 
-    private Long id;
-    private String nome; // (Ex: "Cartão de Crédito", "PIX")
-    private String descricao;
+    private Integer id; //
+    private String nome; //
 
+    public Pagamento() {}
 
-    public Long getId() {
+    public Integer getId() {
         return id;
     }
 
-    public void setId(Long id) {
+    public void setId(Integer id) {
         this.id = id;
     }
 
@@ -22,16 +23,4 @@ public class Pagamento {
     public void setNome(String nome) {
         this.nome = nome;
     }
-
-    public String getDescricao() {
-        return descricao;
-    }
-
-    public void setDescricao(String descricao) {
-        this.descricao = descricao;
-    }
-
-
-
-
 }

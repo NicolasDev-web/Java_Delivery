@@ -1,34 +1,19 @@
 package com.delivery.model;
-
 public class Restaurante {
-    private Long id;
-    private String nome;
-    private String descricao;
-    private String tipoCozinha;
-    private String telefone;
-    private String endereco; // (Simplificado, poderia ser um Objeto Endereco)
-    private double preco; //(Faixa de preço, ex: 1-5)
-    private String horarioDeFuncionamento;
-    private Long idPagamento; //(Chave estrangeira para Pagamento)
+    private Integer id; //
+    private String nome; //
+    private String descricao; //
+    private int telefone; //
+    private String endereco; //
+    private int preco; // (Faixa de preço)
 
+    public Restaurante() {}
 
-    public Restaurante() {
-    }
-
-
-    public String getTelefone() {
-        return telefone;
-    }
-
-    public void setTelefone(String telefone) {
-        this.telefone = telefone;
-    }
-
-    public Long getId() {
+    public Integer getId() {
         return id;
     }
 
-    public void setId(Long id) {
+    public void setId(Integer id) {
         this.id = id;
     }
 
@@ -48,12 +33,12 @@ public class Restaurante {
         this.descricao = descricao;
     }
 
-    public String getTipoCozinha() {
-        return tipoCozinha;
+    public int getTelefone() {
+        return telefone;
     }
 
-    public void setTipoCozinha(String tipoCozinha) {
-        this.tipoCozinha = tipoCozinha;
+    public void setTelefone(int telefone) {
+        this.telefone = telefone;
     }
 
     public String getEndereco() {
@@ -64,30 +49,11 @@ public class Restaurante {
         this.endereco = endereco;
     }
 
-    public double getPreco() {
+    public int getPreco() {
         return preco;
     }
 
-    public void setPreco(double preco) {
+    public void setPreco(int preco) {
         this.preco = preco;
     }
-
-    public String getHorarioDeFuncionamento() {
-        return horarioDeFuncionamento;
-    }
-
-    public void setHorarioDeFuncionamento(String horarioDeFuncionamento) {
-        this.horarioDeFuncionamento = horarioDeFuncionamento;
-    }
-
-    public Long getIdPagamento() {
-        return idPagamento;
-    }
-
-    public void setIdPagamento(Long idPagamento) {
-        this.idPagamento = idPagamento;
-    }
-
 }
-
-

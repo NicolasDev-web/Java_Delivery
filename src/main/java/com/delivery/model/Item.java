@@ -1,32 +1,31 @@
 package com.delivery.model;
 
+
 public class Item {
-    private Long id;
-    private String nome;
-    private String descricao;
-    private String tipo; // (Ex: "Bebida","Lanche")
-    private double preco;
-    private Long idRestaurante;
 
+    private Integer id; //
+    private Integer idRestaurante; //
+    private String nome; //
+    private String descricao; //
+    private Integer idTipo; //
+    private double preco; //
 
-    public Item() {
-    }
+    public Item() {}
 
-
-    public String getTipo() {
-        return tipo;
-    }
-
-    public void setTipo(String tipo) {
-        this.tipo = tipo;
-    }
-
-    public Long getId() {
+    public Integer getId() {
         return id;
     }
 
-    public void setId(Long id) {
+    public void setId(Integer id) {
         this.id = id;
+    }
+
+    public Integer getIdRestaurante() {
+        return idRestaurante;
+    }
+
+    public void setIdRestaurante(Integer idRestaurante) {
+        this.idRestaurante = idRestaurante;
     }
 
     public String getNome() {
@@ -45,6 +44,14 @@ public class Item {
         this.descricao = descricao;
     }
 
+    public Integer getIdTipo() {
+        return idTipo;
+    }
+
+    public void setIdTipo(Integer idTipo) {
+        this.idTipo = idTipo;
+    }
+
     public double getPreco() {
         return preco;
     }
@@ -52,15 +59,4 @@ public class Item {
     public void setPreco(double preco) {
         this.preco = preco;
     }
-
-    public Long getIdRestaurante() {
-        return idRestaurante;
-    }
-
-    public void setIdRestaurante(Long idRestaurante) {
-        this.idRestaurante = idRestaurante;
-    }
-
 }
-
-

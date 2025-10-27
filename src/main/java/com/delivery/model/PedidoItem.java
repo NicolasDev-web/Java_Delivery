@@ -1,36 +1,36 @@
 package com.delivery.model;
 
 public class PedidoItem {
-    private Long id;
-    private Long idPedido;
-    private Long idItem;
-    private int quantidade;
-    private double precoUnitario;
 
+    private Integer id; //
+    private Integer idPedido; //
+    private Integer idItem; //
+    private int quantidade; // (int NOT NULL, pode ser primitivo)
+    private double precoUnitario; // (decimal(5,2) NOT NULL)
 
-    public PedidoItem(){}
+    public PedidoItem() {}
 
-    public Long getId() {
+    public Integer getId() {
         return id;
     }
 
-    public void setId(Long id) {
+    public void setId(Integer id) {
         this.id = id;
     }
 
-    public Long getIdPedido() {
+    public Integer getIdPedido() {
         return idPedido;
     }
 
-    public void setIdPedido(Long idPedido) {
+    public void setIdPedido(Integer idPedido) {
         this.idPedido = idPedido;
     }
 
-    public Long getIdItem() {
+    public Integer getIdItem() {
         return idItem;
     }
 
-    public void setIdItem(Long idItem) {
+    public void setIdItem(Integer idItem) {
         this.idItem = idItem;
     }
 
